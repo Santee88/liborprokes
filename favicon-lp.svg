@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Libor Prokeš – LP</title>
+  <path fill="#172e29" d="M10 1h32a21 21 0 0 1 21 21v32a9 9 0 0 1-9 9H10a9 9 0 0 1-9-9V10a9 9 0 0 1 9-9Z"/>
+  <path fill="#f2f1e9" d="M9 15h15v3h-4v26h9l3-7h3l-2 11H9v-3h4V18H9zM34 15h11c9 0 14 4 14 11s-5 11-13 11h-5v8h5v3H34v-3h1V18h-1zm7 3v16h4c5 0 7-3 7-8s-2-8-7-8z"/>
+  <circle cx="53" cy="48" r="3.5" fill="#a5bb78"/>
+</svg>
